@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+  <title>Education</title>
+</head>
+
+<body>
+
+     <!--Header Enquiry Modal-->
+
+    <div class="modal" id="enBtn" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Book a free demo Now</h5>
+                    <button type="button" id="modalClose" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="">
+                        <div>
+                            <label class="pb-2" for="">Name</label>
+                            <input class="w-100  border" type="text" placeholder="Your Name*" required />
+                            <label class="py-2"   for="">Email</label>
+                            <input class="w-100 border" type="email" placeholder="Your Email*" required />
+                            <label class="py-2"  for="">Phone</label>
+                            <input class="w-100 mb-4 border" type="tel" placeholder="Your Phone*" required />
+                            
+                            <button  id="btn sendMsgBtn ">Send Request</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Mobile Header-->
+
+    <div class="offcanvas offcanvas-start" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+                <img style="width: 60px;" src="images/logo.png"  />
+            </h5>
+
+            <button class="btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="Close">
+
+            </button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav ">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " href="gallery.html">
+                        Gallery
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="education.html">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!--headerSection-->
+
+    <header class="container-fluid bg-white px-lg-5 z-3" id="header">
+        <nav class="navbar navbar-expand-lg p-0">
+            <a href="" class="navbar-brand">
+                <img style="height: 90px; " src="images/logo.png"  />
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="headerNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active nav-hover" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link nav-hover" href="gallery.html">
+                        Gallery
+                    </a>
+                </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover" href="education.html">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+                <button class="btn" data-bs-toggle="modal" data-bs-target="#enBtn" id="headerBtn" type="submit">Book a free demo Now</button>
+            </div>
+        </nav>
+    </header>
+
+
+<section class="container-fluid py-5  firstrow">
+  <div class="container py-5 " id="">
+    <div class="row justify-content-around align-items-center">
+      <div class="col-lg-5 col-12 text-center  overflow-hidden">
+        <img src="images/young-woman-attend-courses-girl-student-studying-holding-notebooks-showing-thumb-up-approval-recommending-company-standing-blue-background.jpg" alt="" class="img-fluid rounded-4">
+      </div>
+      <div class="col-lg-6 col-12 align-content-center pt-lg-0 pt-4">
+        <h2 class="heading">India's Best Education  2026</h2>
+        <p class="text-white">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consectetur rem totam fuga modi perspiciatis, quam laborum eum tempora ea quas repudiandae voluptatem molestiae quod! Debitis officiis quia ullam deserunt quis.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore non eum possimus, laborum, quo odio, iure perspiciatis repellendus porro velit iste cum soluta. Ullam maxime, dolores minima veniam nostrum tempore.
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus facere dignissimos libero amet, perspiciatis fugit deleniti eligendi dolorem iure unde consectetur corporis, similique ducimus porro ipsum atque beatae rerum ex?
+        </p>
+        <button class="primary-btn">Attempt Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!--  Resources Section -->
+
+  <section class="container-fluid py-5 pt-5">
+    <div class="container m-auto">
+      <div class="row">
+        <div class="col-sm-6">
+          <div class="resourceshadding">
+            <h2 class="fw-bold mb-3">Education Preparation Resources</h2>
+            <li class="list-unstyled">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quis obcaecati vero sit provident libero eaque</li>
+          </div>
+        </div>
+        <div class="col-sm-6 d-flex align-items-center justify-content-sm-end mt-sm-0 mt-4 resourceButton">
+        </div>
+      </div>
+      <div class="mt-5 row">
+
+        <!-- Dekstop -->
+
+        <div class="d-lg-flex d-none">
+          <div class="row ">
+            <div class="col-4 ">
+              <div>
+                <div class="w-100 ResItemImg1">
+                  <div class="w-100 p-4  text-white ResItem">
+                    <div class="d-flex text-white mb-3 align-items-center gap-2 ResItemTop">
+                      <h5 class="bg-white"> Mock Tests</h5>
+                      <i class="fa-solid fa-file"></i>
+                      <li class="list-unstyled">40 Topic Tests</li>
+                    </div>
+                    <h5 class="fw-semibold mb-3">Basic  Test Series</h5>
+                    <li class="list-unstyled fw-medium mb-3"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint amet </li>
+                    <div class="bg-white d-flex  align-items-center justify-content-center ResArrow">
+                      <i class="fa-solid fa-right-long "></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-4 ">
+              <div>
+                <div class="w-100 ResItemImg2">
+                  <div class="w-100 p-4  text-white ResItem">
+                    <div class="d-flex text-white mb-3 align-items-center gap-2 ResItemTop">
+                      <h5 class="bg-white">10 Mock Tests</h5>
+                      <i class="fa-solid fa-file"></i>
+                      <li class="list-unstyled">400+ Topic Tests</li>
+                    </div>
+                    <h5 class="fw-semibold mb-3">Basic Test Series</h5>
+                    <li class="list-unstyled fw-medium mb-3"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint amet</li>
+                    <div class="bg-white d-flex  align-items-center justify-content-center ResArrow">
+                      <i class="fa-solid fa-right-long "></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-4 ">
+              <div>
+                <div class="w-100 ResItemImg3">
+                  <div class="w-100 p-4  text-white ResItem">
+                    <div class="d-flex text-white mb-3 align-items-center gap-2 ResItemTop">
+                      <h5 class="bg-white"> Mock Tests</h5>
+                      <i class="fa-solid fa-file"></i>
+                      <li class="list-unstyled">40 Topic Tests</li>
+                    </div>
+                    <h5 class="fw-semibold mb-3">Basic  Test Series</h5>
+                    <li class="list-unstyled fw-medium mb-3"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint amet</li>
+                    <div class="bg-white d-flex  align-items-center justify-content-center ResArrow">
+                      <i class="fa-solid fa-right-long "></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Tab & Mobile -->
+
+        <div class="owl-carousel owl-theme d-lg-none " id="resourcesSlider">
+          <div class=" ">
+            <div>
+              <div class="w-100 ResItemImg1">
+                <div class="w-100 p-4  text-white ResItem">
+                  <div class="d-flex text-white mb-3 align-items-center gap-2 ResItemTop">
+                    <h5 class="bg-white"> Mock Tests</h5>
+                    <i class="fa-solid fa-file"></i>
+                    <li class="list-unstyled">40 Topic Tests</li>
+                  </div>
+                  <h5 class="fw-semibold mb-3">Basic Test Series</h5>
+                  <li class="list-unstyled fw-medium mb-3"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint amet</li>
+                  <div class="bg-white d-flex  align-items-center justify-content-center ResArrow">
+                    <i class="fa-solid fa-right-long "></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class=" ">
+            <div>
+              <div class="w-100 ResItemImg2">
+                <div class="w-100 p-4  text-white ResItem">
+                  <div class="d-flex text-white mb-3 align-items-center gap-2 ResItemTop">
+                    <h5 class="bg-white">15 Mock Tests</h5>
+                    <i class="fa-solid fa-file"></i>
+                    <li class="list-unstyled">40 Topic Tests</li>
+                  </div>
+                  <h5 class="fw-semibold mb-3">15 Mock Test PDFs</h5>
+                  <li class="list-unstyled fw-medium mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint amet</li>
+                  <div class="bg-white d-flex  align-items-center justify-content-center ResArrow">
+                    <i class="fa-solid fa-right-long "></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class=" ">
+            <div>
+              <div class="w-100 ResItemImg3">
+                <div class="w-100 p-4  text-white ResItem">
+                  <div class="d-flex text-white mb-3 align-items-center gap-2 ResItemTop">
+                    <h5 class="bg-white">20 Mock Tests</h5>
+                    <i class="fa-solid fa-file"></i>
+                    <li class="list-unstyled">40 Topic Tests</li>
+                  </div>
+                  <h5 class="fw-semibold mb-3"> Mock Test PDFs</h5>
+                  <li class="list-unstyled fw-medium mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint amet
+                  </li>
+                  <div class="bg-white d-flex  align-items-center justify-content-center ResArrow">
+                    <i class="fa-solid fa-right-long "></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Scholarship Test Section-->
+
+  <section class="container-fluid scholarship" >
+    <div class="container py-5" id="scholarship">
+      <div class="row g-0 align-items-center py-5">
+        <div class="col-lg-6 col-sm-12 text-center rounded-5 overflow-hidden">
+          <img src="images/scholar-tes.webp" class="img-fluid" alt="">
+        </div>
+        <div class="col-lg-6 col-sm-12 align-content-start justify-content-start scholarshipContent">
+
+          <h2 class="heading">What is Education Test?</h2>
+          <p class="text-white">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Autem perspiciatis voluptatum repellat reiciendis ipsum rem, quisquam nostrum error consequuntur sequi ipsa quis iure quidem ullam fuga, distinctio perferendis doloremque et.
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Placeat aperiam tenetur fugit obcaecati consequuntur, sint blanditiis natus, praesentium cum quod reprehenderit, iusto atque voluptatibus vitae ullam maiores deleniti sunt necessitatibus?
+          </p>
+          <button class="primary-btn">Attemt Now</button>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Test Details -->
+
+  <section class="container-fluid py-5" id="why">
+        <div class="container px-0">
+            <div class="row g-0">
+                <div class="col-12 px-0 g-0 justify-content-between d-lg-flex d-block align-items-center">
+                    <div class="flex-wrap">
+                        <h2 class="heading1">Education Test Details</h2>
+                        <p style="color: var(--textColor); font-weight: bold;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, laudantium voluptates molestias quos in nemo cupiditate nostrum esse sit quam excepturi</p>
+                    </div>
+                    <button class="test-btn">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <section class="container-fluid py-0 " id="benefits">
+    <div class="container px-0 ">
+      <div class="row g-0 justify-content-around 4">
+
+        <!-- Card 1 -->
+        <div class="col-lg-4 col-md-6 frequentCard benifitscard ">
+          <div class="benefit-card h-100 ">
+            <div class="d-flex align-items-start gap-3">
+              <i class="fa-solid fa-circle-check cardIcon"></i>
+              <div class="cardContent ">
+                <h5>Paper Medium & Mode</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente, at minima ab obcaecati esse doloribus nam quas, reprehenderit iusto repudiandae harum aliquam a soluta qui, eos cum cumque eum repellendus.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-lg-4 col-md-6 frequentCard benifitscard">
+          <div class="benefit-card h-100">
+            <div class="d-flex align-items-start gap-3">
+              <i class="fa-solid fa-circle-check cardIcon"></i>
+              <div>
+                <h5>Lorem ipsum dolor sit iste?</h5>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed facere numquam, at eveniet corporis fugit maxime unde, necessitatibus facilis possimus hic ad non porro </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-lg-4 col-md-6 frequentCard benifitscard">
+          <div class="benefit-card h-100">
+            <div class="d-flex align-items-start gap-3">
+              <i class="fa-solid fa-circle-check cardIcon"></i>
+              <div>
+                <h5>Discounted Access to Coaching</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, expedita est esse temporibus beatae nobis quis quod quo eum blanditiis, quia similique at. Aspernatur voluptas, molestias repellendus eos sequi exercitationem.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-lg-4 col-md-6 frequentCard benifitscard">
+          <div class="benefit-card h-100">
+            <div class="d-flex align-items-start gap-3">
+              <i class="fa-solid fa-circle-check cardIcon"></i>
+              <div>
+                <h5>No Financial Barriers</h5>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel esse inventore necessitatibus quaerat! Eum tempore, adipisci explicabo consectetur iste saepe a quam? Mollitia porro, cum nihil officiis velit libero quibusdam?</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-lg-4 col-md-6 frequentCard benifitscard">
+          <div class="benefit-card h-100">
+            <div class="d-flex align-items-start gap-3">
+              <i class="fa-solid fa-circle-check cardIcon"></i>
+              <div>
+                <h5>Scholarship Based on Merit</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui enim magnam, ipsum quas quos neque rerum recusandae ipsam nihil temporibus, fugit veritatis eos voluptatum consectetur dolorum expedita molestiae perferendis libero.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-lg-4 col-md-6 frequentCard benifitscard">
+          <div class="benefit-card h-100">
+            <div class="d-flex align-items-start gap-3">
+              <i class="fa-solid fa-circle-check cardIcon"></i>
+              <div>
+                <h5>Best  Preparation Support</h5>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae accusantium suscipit veritatis non adipisci incidunt, repellendus corporis fugiat facilis sequi sed quas aliquam, tempore deserunt, iste cum rem! Voluptas, consequuntur!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Footer Section -->
+
+   <footer class="qfg-footer position-relative text-black">
+
+        <!-- Slanted Shape -->
+        <div class="footer-shape"></div>
+
+        <div class="container text-center py-5">
+
+            <!-- Logo -->
+            <img src="images/WhatsApp_Image_2026-01-10_at_1.09.23_PM-removebg-preview.png"  class="img-fluid mb-4 logoFooter" alt="logo">
+
+            <!-- Menu -->
+            <ul class="nav justify-content-center mb-4 flex-wrap links">
+                <li class="nav-item"><a class="nav-link " href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link " href="#">Services</a></li>
+                <li class="nav-item"><a class="nav-link " href="#">Resources</a></li>
+                <li class="nav-item"><a class="nav-link " href="#">Case Studies</a></li>
+                <li class="nav-item"><a class="nav-link " href="#">Software Grants & Discounts</a></li>
+            </ul>
+
+            <!-- Social Icons -->
+            <div class="d-flex justify-content-center gap-3 mb-4">
+                <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="row pt-3 border-top border-light footerlast">
+                <div class="col-md-6 text-md-start text-center mb-2 mb-md-0">
+                    © 2023 QFG Agency All Rights Reserved
+                </div>
+                <div class="col-md-6 text-md-end text-center">
+                    <a href="#" class=" me-3">Privacy & Policy</a>
+                    <a href="#" >Terms & Conditions</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+
+
+</html>

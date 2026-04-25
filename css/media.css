@@ -1,0 +1,59 @@
+/* Mobible */
+@media (max-width: 576px) {
+    .ChooseUsL{
+    top: 40px;
+    left: 40px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px){
+    .ChooseUsL{
+    top: 40px;
+    left: 40px;
+  }
+  .ChooseUsRcontent>h3{
+    font-size: 20px;
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  #scholarship img{
+    transform: translateX(0%);
+    transform: translateY(-30px);
+    width: 100%;
+    }
+  .scholarshipContent p{
+  padding-right: 0px;
+}
+
+}  
+
+
+.topperCardCol {
+  width: 100%;
+}
+
+@media (min-width: 576px) {
+  .topperCardCol {
+    width: 50%;
+  }
+}
+
+@media (min-width: 768px) {
+  .topperCardCol {
+    width: 33.33%;
+  }
+}
+
+@media (min-width: 992px) {
+  .topperCardCol {
+    width: 20%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .topperCardCol {
+    width: 14.28%;
+  }
+}

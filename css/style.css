@@ -1,0 +1,701 @@
+
+:root{
+    --primaryColor:#142634;
+    --textColor: #142634;
+    --background:#142634;
+    --headingColor: white;
+    --hoverColor:#F8A712;
+    --buttonColor: #E3F2FD;
+}
+
+
+
+/*------------------------------------ Header---------------------------- */
+header{
+	position: fixed;
+	top: 20px;
+    background: linear-gradient(135deg, #F5F7FA, #E3F2FD);
+}
+#headerNav >ul{
+	gap: 30px;
+	padding: 0px 30px;
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+#headerNav >ul >li >a{
+	color: var(--textColor);
+	
+
+}
+.nav-hover {
+  position: relative;
+  color: #142634;
+  font-weight: 500;
+  padding-bottom: 6px;
+}
+
+.nav-hover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #F9A825; /* Gold */
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-hover:hover::after {
+  width: 100%;
+}
+
+.modal-content{
+    background-color: var(--primaryColor);
+    color: var(--headingColor);
+}
+
+
+#headerBtn{
+	padding: 10px 20px;
+	color: var(--headingColor);
+	background: var(--primaryColor);
+	border-radius: 30px;
+	font-size: 16px;
+    font-weight: 500;
+    border: none;
+    animation: headerBtnBg 1.2s infinite;
+    animation-timing-function: linear;
+}
+
+/* ---------------------------Home ------------------- */
+
+.homeHero{
+  background-color: var(--background);
+}
+
+.frequentCard{
+    padding: 20px;
+    background: white;
+    overflow: hidden;
+    border: #00000026 1px solid;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 20px;
+}
+
+.frequentCard h5{
+    font-weight: bold;
+    color: black;
+    font-size: 18px;
+    
+}
+.frequentCard:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.frequentCard{
+    padding: 20px;
+    background: white;
+    overflow: hidden;
+    border: #00000026 1px solid;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 20px;
+    color: var(--textColor);
+}
+/* ----------------------------------------------------form section---------------------------------------------- */
+#form-section{
+    background: var(--background);
+    color: var(--textColor);
+}
+.form-row img{
+    border-radius: 15px;
+}
+#form{
+    background: white;
+    border-radius: 15px;
+    height: fit-content;
+}
+#form h1{
+    text-align: center;
+
+}
+.capcha{
+    display: flex;
+    gap: 10px;
+}
+#form button{
+    color: white;
+    background: var(--background);
+}
+#form button:hover{
+    background: #24314152;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Bootstrap tasks section */
+
+/* biggest section */
+
+
+.heading{
+    font-weight: bold;
+    color: var(--textColor);
+}
+#biggest p{
+    margin: auto;
+}
+.biggest-btns{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.primary-btn{
+    background: var(--primaryColor);
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+.primary-btn:hover{
+    background: var(--buttonresponsive);
+    color: white;
+    transition: 0.3s;
+}
+.secondary-btn{
+    background: white;
+    color: black;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+.secondary-btn:hover{
+    background: var(--buttonresponsive);
+    color: white;
+    transition: 0.3s;
+}
+.detailcard{
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.detailcard:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#scholarship{
+    max-width: 1350px;
+}
+#scholarship img{
+    border-radius: 15px;
+    transform: translateX(50px);
+}
+/*------------------------------------ why Choose us--------------------------------------- */
+
+#whyChooseUs{
+   background: var(--background);
+   color: white;
+
+}
+.benifitscard{
+    max-width: 410px;
+    height: 100px;
+    color: var(--textColor);
+}
+
+/*------------------------------------ Popular Courses / Programs--------------------------------------- */
+.courses{
+    background: var(--background);
+    
+}
+.courses h2{
+    color: white;
+}
+
+.howcard{
+    width: 100%;
+    
+}
+.howcard p{
+    color: var(--textColor);
+}
+
+
+#why{
+    background: var(--section-color);
+}
+#benefits{
+    background: var(--section-color);
+    padding-bottom: 50px!important;
+}    
+
+
+
+
+/* -----------------toppers section---------------------- */
+.toppers{
+    background: var(--background);
+    
+}
+.topper-card{
+    position: relative;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.topper-card:hover{
+    transform: translateY(-5px);
+}
+.topper-circle{
+    width: 130px;
+    height: 130px;
+    overflow: hidden;
+    border: 1px solid var(--primaryColor);
+    border-radius: 50%;
+    margin: auto;
+}
+.topper-circle img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.topper-name{
+    /* width: 200px; */
+    font-weight: bold;
+    color: black;
+    margin-top: 30px;
+}
+.air-tag{
+    position: absolute;
+    width: 120px;
+    top: 125px;
+    left: 50%;
+    transform: translateX(-43.5%);
+    background: var(--primaryColor);
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+.topperRow {
+  display: flex;
+  flex-wrap: wrap;
+}
+.topperCardCol {
+  width: 14.2857%; /* 7 per row */
+}
+
+/*---------------------- faq -------------------*/
+#faq{
+    background: var(--background);
+}
+
+.accordion-body{
+    font-size: smaller;
+    color: gray;
+    font-style: italic;
+}
+
+
+
+/*------------------------------ Education-------------------------- */
+
+.resourceshadding{
+  color:#243141 ;
+}
+.resourceButton>button{
+  border: none;
+  background-color: var(--background);
+  border-radius: 5px;
+  font-weight: 600;
+  
+}
+.firstrow{
+  padding-top: 120px !important;
+  background-color: var(--background);
+}
+
+#form{
+  box-shadow: 0px 0px 5px 2px var(--background);
+}
+
+.background{
+  background-color: var(--background);
+}
+.ResItemImg1{
+  background: url("../images/imgi_87_Basic-CLAT-Test-Series-2025.jpg") center no-repeat ;
+  background-size: cover;
+}
+.ResItemImg2{
+  background: url("../images/imgi_88_15-CLAT-Mock-Test-PDFs.jpg") center no-repeat ;
+  background-size: cover;
+}
+.ResItemImg3{
+  background: url("../images/imgi_89_Essential-CLAT-Test-Series-2025.jpg") center no-repeat ;
+  background-size: cover;
+}
+.ResItem{
+  background-color: #142634da;
+}
+.ResItemTop>h5{
+  color: var(--textColor);
+  padding: 5px 8px;
+  border-radius: 10px 0px 10px 0px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.ResItemTop>i{
+  font-size: 22px;
+}
+.ResItemTop>li{
+  font-size: 14px;
+}
+.ResArrow{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--textColor);
+}
+
+.scholarship{
+  background-color: var(--background);
+}
+#scholarship{
+    max-width: 1350px;
+    
+}
+#scholarship img{
+    border-radius: 15px;
+    transform: translateX(50px);
+}
+.scholarshipContent p{
+  padding-right: 150px;
+}
+
+.heading{
+    font-weight: bold;
+    color: var(--headingColor);
+}
+.heading1{
+  font-weight: bold;
+    color: var(--textColor);
+}
+
+.primary-btn{
+    background: white;
+    color: var(--textColor);
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+.primary-btn:hover{
+    background: var(--background);
+    color: white;
+    transition: 0.3s;
+    box-shadow: 0px 0px 5px 2px white;
+}
+.test-btn{
+      background: var(--background);
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+#why{
+    background: var(--baheadingColorckground);
+}
+#benefits{
+    background: var(--headingColor);
+    padding-bottom: 50px!important;
+}    
+.frequentCard{
+    padding: 20px;
+    background: white;
+    overflow: hidden;
+    border: #142634 1px solid;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 20px;
+}
+.benifitscard{
+    max-width: 410px;
+    height: 100px;
+}
+.frequentCard h5{
+    font-weight: bold;
+    color: black;
+    font-size: 18px;
+    
+}
+.frequentCard:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cardContent h5{
+  color: var();
+}
+.cardContent p{
+  color: var();
+}
+.cardIcon{
+  color: var(--textColor);
+  font-size: 20px;
+}
+
+
+
+/* ---------------------------Footer ------------------------------*/
+
+
+.qfg-footer {
+  background: linear-gradient(135deg, #F5F7FA, #E3F2FD);
+  padding-top: 140px;
+  font-family: Arial, sans-serif;
+}
+.links li a{
+  color: var(--textColor);
+}
+.footer-shape {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 140px;
+  background: #142634;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+.logoFooter{
+    width: 200px;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.15))
+}
+
+.qfg-footer .nav-link {
+  font-weight: 500;
+}
+.nav-item{
+    color: #142634;
+    font-weight: 700;
+}
+.videobtn{
+  color: white !important;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  color: var(--textColor);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  text-decoration: none;
+}
+.social-icon a{
+  color: var(--textColor);
+}
+.social-icon:hover{
+    color: white;
+    background-color: var(--background);
+}
+.footerlast{
+     color: #142634;
+}
+
+/* -----------------------------------Gallery Css----------------------- */
+
+
+/* gallery card css */
+.CardSection{
+    padding-top: 180px !important;
+  background-color: var(--background);
+  color: var(--headingColor);
+}
+.CardSection h2{
+    color: var(--headingColor);
+}
+.CardSection >p{
+    color: var(--headingColor);   
+}
+.Cardmid{
+  color: #243141;
+}
+.Cardcontent{
+  color: #243141;
+}
+.Cardcontent>a{
+  background-color: var(--background);
+  color: white;
+  border-radius: 30px;
+}
+
+/* Video Section CSS */
+.videoOutter h2{
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+    color: #000000;
+}
+.videoSection{
+    background-color: transparent;
+    background-image: linear-gradient(180deg, #1d3582ef 0%, #000000 40%);
+    height: 250px;
+    position: relative;
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+
+.videoSection p{
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    
+}
+.videoSection h4{
+    font-size: 17px;
+    font-weight: 400;
+    color: #C0BDDB;
+}
+
+.videoSection button{
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    background-color: #B7979780;
+    font-family: "Jost", Sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 50px;
+    padding: 15px;
+    color: white;
+    text-align: center;
+    z-index: 1;
+}
+
+
+/* gallery banner css */
+
+.galleryBanner{
+    background: var(--background);
+    padding-top: 80px;
+}
+.galleryBanner h3{
+    color: var(--headingColor);
+}
+.ChooseUsL{
+  top: 80px;
+  left: 80px;
+}
+.ChooseUsL{
+ color: var(--textColor);
+ text-shadow:  #142634;
+}
+.ChooseUsRcontent{
+  border: 1px solid #ccc;
+}
+.ChooseUsRcontent>h3{
+  font-size: 24px;
+  
+}
+
+
+/*-------------------- about -----------------------*/
+
+
+.about-hero{
+  background: var(--background);
+  color:#fff;
+  padding:150px 0px 100px 0px;
+}
+
+
+.section-title{
+  font-weight:700;
+  color:var(--textColor);
+}
+
+
+.box{
+  background:#fff;
+  border-radius:18px;
+  padding:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  height:100%;
+}
+
+.abouttext{
+  color: var(--textColor);
+}
+
+.stats{
+  background:var(--navy);
+  color:#fff;
+}
+.stats h2{
+  color:var(--gold);
+  font-weight:700;
+}
+
+.round-img{
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+.aboutbotom{
+  background-color: var(--background);
+}
+
+/* ------------Contact-Us---------------- */
+
+/* Contact Us Page */
+.heroSection h1{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	color: white;
+	text-transform: capitalize;
+	font-size: 60px;
+	font-weight: bold;
+}
+
+#contactHeading{
+	background: var(--primaryColor);
+	font-size: 20px;
+	color: white;
+	text-transform: uppercase;
+	font-weight: 700;
+}
+#contactContent{
+	text-align: center;
+	
+	
+}
+#contactContent h6{
+	color: var(--primaryColor);
+}
+#contactContent p a{
+	text-decoration: none;
+	color: black;
+}
+
+.contactForm{
+  background: var(--background);
+}
+
+.contactAdrress{
+  color: var(--headingColor);
+}
+.address h2 , .map h2{
+  color: var(--primaryColor);
+}
